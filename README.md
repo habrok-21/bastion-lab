@@ -16,10 +16,9 @@ The goal of this lab was to take a working web application and harden it the way
 6. [Deployment Walkthrough](#6-deployment-walkthrough)
 7. [Verification](#7-verification)
 8. [Attack Simulation and Results](#8-attack-simulation-and-results)
-9. [Daily Operations Reference](#10-daily-operations-reference)
-10. [Lessons Learned](#11-lessons-learned)
-11. [Future Improvements](#12-future-improvements)
-
+9. [Daily Operations Reference](#9-daily-operations-reference)
+10. [Lessons Learned](#10-lessons-learned)
+11. [Future Improvements](#11-future-improvements)
 ---
 
 ## 1. Project Overview
@@ -399,7 +398,7 @@ Then simply `ssh webapp`.
 
 ---
 
-## 12. Screenshots
+## Screenshots
 
 Screenshots are being added as the lab is documented
 
